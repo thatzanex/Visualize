@@ -66,7 +66,7 @@ const PPTXPreview = ({ url, provider = 'google', className = '' }) => {
              href={url} 
              target="_blank" 
              rel="noreferrer"
-             className="p-2 bg-black/60 backdrop-blur-md rounded-lg text-zinc-400 hover:text-white transition-colors"
+             className="p-2 bg-black/60 backdrop-blur-md rounded-lg text-zinc-400 hover:text-purple-500 transition-colors"
              title="Download Original"
            >
              <ExternalLink size={16} />

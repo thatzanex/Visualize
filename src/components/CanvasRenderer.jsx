@@ -84,7 +84,7 @@ function ContentGrid({ section }) {
   const motionProps = getSectionMotionProps(section.visualEffect);
   return (
     <motion.section className="py-20 px-8 max-w-6xl mx-auto" {...motionProps}>
-      <h2 className="text-3xl font-semibold text-white mb-4 tracking-tight">
+      <h2 className="text-3xl font-semibold text-purple-500 mb-4 tracking-tight">
         {renderMarkdown(section.headline)}
       </h2>
       <p className="text-zinc-400 text-lg mb-12 max-w-2xl">
@@ -117,7 +117,7 @@ function FeatureReveal({ section }) {
         whileInView="visible"
         viewport={{ once: true }}
         variants={fadeUp}
-        className="text-3xl font-semibold text-white mb-4 tracking-tight"
+        className="text-3xl font-semibold text-purple-500 mb-4 tracking-tight"
       >
         {renderMarkdown(section.headline)}
       </motion.h2>
@@ -166,7 +166,7 @@ function InteractiveChart({ section }) {
         viewport={{ once: true }}
         variants={fadeUp}
       >
-        <h2 className="text-3xl font-semibold text-white mb-4 tracking-tight">
+        <h2 className="text-3xl font-semibold text-purple-500 mb-4 tracking-tight">
           {renderMarkdown(section.headline)}
         </h2>
         <p className="text-zinc-400 text-lg mb-12 max-w-2xl">
@@ -270,7 +270,7 @@ const CanvasRenderer = ({ data }) => {
   const heroStyle = data.hero.style || 'dark';
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-white selection:bg-indigo-500/30">
+    <div className="min-h-screen bg-zinc-950 text-purple-500 selection:bg-indigo-500/30">
 
       {/* ── Hero ──────────────────────────────────────────────────── */}
       <section className={`relative min-h-[88vh] flex flex-col items-center justify-center overflow-hidden ${getHeroClasses(heroStyle)}`}>
@@ -329,10 +329,10 @@ const CanvasRenderer = ({ data }) => {
           className="py-32 bg-gradient-to-b from-zinc-950 to-black border-t border-zinc-800/50"
         >
           <div className="max-w-4xl mx-auto text-center px-8">
-            <h2 className="text-4xl md:text-5xl font-bold mb-10 text-white">
+            <h2 className="text-4xl md:text-5xl font-bold mb-10 text-purple-500">
               {data.conclusion.title}
             </h2>
-            <button className="px-10 py-5 bg-indigo-600 hover:bg-indigo-500 text-white rounded-full font-bold shadow-2xl shadow-indigo-600/20 transition-all hover:scale-105 active:scale-95 text-lg">
+            <button className="px-10 py-5 bg-indigo-600 hover:bg-indigo-500 text-purple-500 rounded-full font-bold shadow-2xl shadow-indigo-600/20 transition-all hover:scale-105 active:scale-95 text-lg">
               {data.conclusion.linkText}
             </button>
           </div>
