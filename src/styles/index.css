@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --primary-color: #6366f1;
+  --secondary-color: #10b981;
+  --surface-color: #131316;
+  --text-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.force-white {
+  color: #ffffff !important;
+}
+
+.force-white * {
+  color: #ffffff !important;
+}
+
+/* Light Theme Overrides */
+:root.light {
+  color-scheme: light;
+}
+
+.light aside {
+  background-color: #ffffff !important;
+  border-right-color: #e5e7eb !important;
+}
+
+.light header {
+  background-color: #ffffff !important;
+  border-bottom-color: #e5e7eb !important;
+}
+
+.light main {
+  background-color: #f3f4f6 !important;
+}
+
+/* Sidebar Active/Inactive Contrast */
+.light aside button {
+  color: #4b5563 !important; /* text-zinc-600 */
+}
+
+.light aside button:hover {
+  background-color: #f3f4f6 !important;
+  color: #111827 !important;
+}
+
+.light aside button[class*="bg-white/10"] {
+  background-color: #6366f11a !important; /* indigo-500/10 */
+  color: #4f46e5 !important; /* indigo-600 */
+}
+
+.light .bg-\[\#131316\],
+.light .bg-\[\#1A1A1D\],
+.light .bg-zinc-900\/20,
+.light .bg-zinc-900\/30,
+.light .bg-zinc-900\/50,
+.light .bg-zinc-900,
+.light .bg-zinc-950,
+.light .bg-zinc-950\/50 {
+  background-color: #ffffff !important;
+  border-color: #e5e7eb !important;
+}
+
+.light .text-zinc-100,
+.light .text-zinc-200,
+.light .text-zinc-300 {
+  color: #1f2937 !important; /* gray-800 */
+}
+
+.light ::placeholder {
+  color: #9ca3af !important;
+}
+
+.light .text-zinc-400,
+.light .text-zinc-500,
+.light .text-zinc-600 {
+  color: #4b5563 !important;
+}
+
+.light .border-zinc-800,
+.light .border-zinc-800\/50,
+.light .border-zinc-800\/80,
+.light .border-zinc-700,
+.light .border-zinc-200 {
+  border-color: #e2e8f0 !important;
+}
+
+.light .bg-zinc-800 {
+  background-color: #f1f5f9 !important; /* zinc-100 equivalent */
+  color: #64748b !important; /* zinc-500 for better text contrast */
+}
+
+.light .text-zinc-400 {
+  color: #64748b !important;
+}
+
+.light .hover\:bg-zinc-800:hover,
+.light .hover\:bg-zinc-800\/50:hover,
+.light .hover\:bg-zinc-900:hover {
+  background-color: #f9fafb !important; /* zinc-50 */
+}
+
+.light .bg-black,
+.light .bg-\[\#131316\],
+.light .bg-\[\#1A1A1D\] {
+  background-color: #ffffff !important;
+}
+
+.light .shadow-2xl,
+.light .shadow-black\/50 {
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.05) !important;
+}
